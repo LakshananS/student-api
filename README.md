@@ -1,6 +1,6 @@
 # Student API
 
-A Java 17 and Spring Boot REST API for the OUSL AWS DevSecOps lab. It stores student records in PostgreSQL and is designed to run as a non-root Docker container on EC2, with the database hosted in private RDS subnets.
+A Java 17 and Spring Boot 4.2 REST API for the OUSL AWS DevSecOps lab. It stores student records in PostgreSQL and is designed to run as a non-root Docker container on EC2, with the database hosted in private RDS subnets.
 
 ## API
 
