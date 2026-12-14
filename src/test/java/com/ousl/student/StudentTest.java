@@ -1,4 +1,4 @@
-﻿package com.ousl.student;
+package com.ousl.student;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import org.junit.jupiter.api.Test;

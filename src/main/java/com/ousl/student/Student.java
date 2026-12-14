@@ -1,4 +1,4 @@
-﻿package com.ousl.student;
+package com.ousl.student;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

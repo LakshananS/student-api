@@ -1,4 +1,4 @@
-﻿package com.ousl.student;
+package com.ousl.student;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

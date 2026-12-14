@@ -1,4 +1,4 @@
-﻿package com.ousl.student;
+package com.ousl.student;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 

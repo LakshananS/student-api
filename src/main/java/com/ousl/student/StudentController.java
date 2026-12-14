@@ -1,4 +1,4 @@
-﻿package com.ousl.student;
+package com.ousl.student;
 
 import jakarta.validation.Valid;
 import java.util.List;
